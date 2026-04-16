@@ -1,0 +1,9 @@
+{
+    "name": "frostorio-redux",
+    "version": "0.1.0",
+    "title": "Frostorio Redux",
+    "author": "Keheck",
+    "factorio_version": "2.0",
+    "dependencies": ["base >= 2.0"],
+    "description": "Nauvis has been ravaged by a great ice age. No live has been detected on the planet, and frequent blizzards plague the surface."
+}
